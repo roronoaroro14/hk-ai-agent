@@ -1,0 +1,4502 @@
+[
+  {
+    "tx_id": "TX-NORM-1000",
+    "timestamp": "2026-11-27T09:50:00Z",
+    "amount_hkd": 308479.68,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 95 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1001",
+    "timestamp": "2026-11-10T00:56:00Z",
+    "amount_hkd": 197818.08,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 34 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1002",
+    "timestamp": "2026-11-08T12:18:00Z",
+    "amount_hkd": 340643.57,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 33 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1003",
+    "timestamp": "2026-11-25T20:09:00Z",
+    "amount_hkd": 21155.6,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 95 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1004",
+    "timestamp": "2026-11-08T13:56:00Z",
+    "amount_hkd": 203761.57,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 29 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1005",
+    "timestamp": "2026-11-19T22:53:00Z",
+    "amount_hkd": 35660.02,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 82 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1006",
+    "timestamp": "2026-11-13T14:15:00Z",
+    "amount_hkd": 112839.89,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1007",
+    "timestamp": "2026-11-29T01:16:00Z",
+    "amount_hkd": 295233.21,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 32 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1008",
+    "timestamp": "2026-11-15T03:19:00Z",
+    "amount_hkd": 115877.73,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 13 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1009",
+    "timestamp": "2026-11-10T01:36:00Z",
+    "amount_hkd": 59902.27,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 75 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1010",
+    "timestamp": "2026-11-08T11:04:00Z",
+    "amount_hkd": 131133.08,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 27 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1011",
+    "timestamp": "2026-11-04T04:35:00Z",
+    "amount_hkd": 286001.87,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 63 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1012",
+    "timestamp": "2026-11-16T08:09:00Z",
+    "amount_hkd": 117146.49,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1013",
+    "timestamp": "2026-11-14T18:44:00Z",
+    "amount_hkd": 288075.8,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 26 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1014",
+    "timestamp": "2026-11-27T22:43:00Z",
+    "amount_hkd": 27862.37,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 95 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1015",
+    "timestamp": "2026-11-04T16:29:00Z",
+    "amount_hkd": 211407.57,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 48 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1016",
+    "timestamp": "2026-11-27T09:14:00Z",
+    "amount_hkd": 136688.79,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 85 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1017",
+    "timestamp": "2026-11-08T19:51:00Z",
+    "amount_hkd": 343594.72,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1018",
+    "timestamp": "2026-11-15T04:40:00Z",
+    "amount_hkd": 296828.06,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 13 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1019",
+    "timestamp": "2026-11-05T14:22:00Z",
+    "amount_hkd": 259156.09,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 50 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1020",
+    "timestamp": "2026-11-30T20:58:00Z",
+    "amount_hkd": 165442.93,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 11 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1021",
+    "timestamp": "2026-11-18T01:57:00Z",
+    "amount_hkd": 164606.68,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 71 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1022",
+    "timestamp": "2026-11-08T13:48:00Z",
+    "amount_hkd": 175372.23,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1023",
+    "timestamp": "2026-11-24T18:46:00Z",
+    "amount_hkd": 60784.62,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 55 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1024",
+    "timestamp": "2026-11-11T11:37:00Z",
+    "amount_hkd": 276143.22,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 25 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1025",
+    "timestamp": "2026-11-23T21:06:00Z",
+    "amount_hkd": 173684.8,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 45 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1026",
+    "timestamp": "2026-11-14T06:46:00Z",
+    "amount_hkd": 33206.59,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1027",
+    "timestamp": "2026-11-30T13:55:00Z",
+    "amount_hkd": 245170.09,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 37 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1028",
+    "timestamp": "2026-11-14T05:46:00Z",
+    "amount_hkd": 33968.51,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 77 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1029",
+    "timestamp": "2026-11-05T09:26:00Z",
+    "amount_hkd": 82068.54,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 25 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1030",
+    "timestamp": "2026-11-06T15:20:00Z",
+    "amount_hkd": 21456.38,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 12 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1031",
+    "timestamp": "2026-11-29T03:16:00Z",
+    "amount_hkd": 345643.03,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 69 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1032",
+    "timestamp": "2026-11-27T17:23:00Z",
+    "amount_hkd": 214969.91,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 33 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1033",
+    "timestamp": "2026-11-15T18:54:00Z",
+    "amount_hkd": 224767.65,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 61 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1034",
+    "timestamp": "2026-11-02T21:45:00Z",
+    "amount_hkd": 275000.64,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1035",
+    "timestamp": "2026-11-22T06:17:00Z",
+    "amount_hkd": 121886.3,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 11 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1036",
+    "timestamp": "2026-11-24T02:25:00Z",
+    "amount_hkd": 313657.62,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1037",
+    "timestamp": "2026-11-21T22:48:00Z",
+    "amount_hkd": 34531.61,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 50 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1038",
+    "timestamp": "2026-11-20T06:42:00Z",
+    "amount_hkd": 319348.61,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 85 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1039",
+    "timestamp": "2026-11-09T17:17:00Z",
+    "amount_hkd": 149725.26,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 98 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1040",
+    "timestamp": "2026-11-03T22:37:00Z",
+    "amount_hkd": 129301.25,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1041",
+    "timestamp": "2026-11-03T23:24:00Z",
+    "amount_hkd": 135640.01,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 98 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1042",
+    "timestamp": "2026-11-11T01:28:00Z",
+    "amount_hkd": 61001.57,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 26 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1043",
+    "timestamp": "2026-11-03T09:18:00Z",
+    "amount_hkd": 136083.54,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1044",
+    "timestamp": "2026-11-25T23:12:00Z",
+    "amount_hkd": 264433.71,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1045",
+    "timestamp": "2026-11-22T04:17:00Z",
+    "amount_hkd": 114737.23,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1046",
+    "timestamp": "2026-11-14T07:19:00Z",
+    "amount_hkd": 303010.62,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 10 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1047",
+    "timestamp": "2026-11-21T05:11:00Z",
+    "amount_hkd": 148771.67,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1048",
+    "timestamp": "2026-11-16T07:12:00Z",
+    "amount_hkd": 268276.02,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1049",
+    "timestamp": "2026-11-10T21:08:00Z",
+    "amount_hkd": 245635.44,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 56 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1050",
+    "timestamp": "2026-11-14T12:46:00Z",
+    "amount_hkd": 135158.0,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 11 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1051",
+    "timestamp": "2026-11-23T02:44:00Z",
+    "amount_hkd": 235998.63,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 90 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1052",
+    "timestamp": "2026-11-29T03:38:00Z",
+    "amount_hkd": 17729.96,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 65 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1053",
+    "timestamp": "2026-11-02T03:11:00Z",
+    "amount_hkd": 312765.93,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1054",
+    "timestamp": "2026-11-25T22:04:00Z",
+    "amount_hkd": 150760.67,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1055",
+    "timestamp": "2026-11-17T16:20:00Z",
+    "amount_hkd": 232227.07,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1056",
+    "timestamp": "2026-11-02T23:01:00Z",
+    "amount_hkd": 300815.73,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1057",
+    "timestamp": "2026-11-03T00:10:00Z",
+    "amount_hkd": 218872.82,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 93 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1058",
+    "timestamp": "2026-11-27T22:44:00Z",
+    "amount_hkd": 296173.69,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 71 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1059",
+    "timestamp": "2026-11-06T13:59:00Z",
+    "amount_hkd": 318903.6,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1060",
+    "timestamp": "2026-11-30T22:08:00Z",
+    "amount_hkd": 331597.1,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 97 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1061",
+    "timestamp": "2026-11-08T18:23:00Z",
+    "amount_hkd": 81240.95,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1062",
+    "timestamp": "2026-11-17T06:29:00Z",
+    "amount_hkd": 332624.57,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 3 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1063",
+    "timestamp": "2026-11-29T01:49:00Z",
+    "amount_hkd": 172304.62,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 49 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1064",
+    "timestamp": "2026-11-15T08:56:00Z",
+    "amount_hkd": 327002.08,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 97 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1065",
+    "timestamp": "2026-11-27T16:25:00Z",
+    "amount_hkd": 274712.65,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 27 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1066",
+    "timestamp": "2026-11-07T08:27:00Z",
+    "amount_hkd": 100161.94,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 29 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1067",
+    "timestamp": "2026-11-24T19:28:00Z",
+    "amount_hkd": 276334.85,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 16 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1068",
+    "timestamp": "2026-11-26T13:38:00Z",
+    "amount_hkd": 135793.55,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 53 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1069",
+    "timestamp": "2026-11-17T21:03:00Z",
+    "amount_hkd": 78217.43,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1070",
+    "timestamp": "2026-12-01T05:38:00Z",
+    "amount_hkd": 264509.13,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 91 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1071",
+    "timestamp": "2026-11-21T23:38:00Z",
+    "amount_hkd": 164919.43,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 89 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1072",
+    "timestamp": "2026-11-16T16:57:00Z",
+    "amount_hkd": 230616.51,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 91 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1073",
+    "timestamp": "2026-11-01T20:40:00Z",
+    "amount_hkd": 260799.46,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1074",
+    "timestamp": "2026-11-23T03:07:00Z",
+    "amount_hkd": 234521.82,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 70 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1075",
+    "timestamp": "2026-11-22T15:31:00Z",
+    "amount_hkd": 102760.71,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 46 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1076",
+    "timestamp": "2026-11-24T08:49:00Z",
+    "amount_hkd": 293697.73,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1077",
+    "timestamp": "2026-11-06T08:30:00Z",
+    "amount_hkd": 316967.85,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 61 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1078",
+    "timestamp": "2026-11-18T20:08:00Z",
+    "amount_hkd": 201583.13,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 24 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1079",
+    "timestamp": "2026-11-04T13:10:00Z",
+    "amount_hkd": 133877.66,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 69 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1080",
+    "timestamp": "2026-11-07T07:41:00Z",
+    "amount_hkd": 60758.69,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 8 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1081",
+    "timestamp": "2026-11-25T14:57:00Z",
+    "amount_hkd": 267739.64,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1082",
+    "timestamp": "2026-11-02T23:01:00Z",
+    "amount_hkd": 114675.72,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 43 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1083",
+    "timestamp": "2026-11-21T15:53:00Z",
+    "amount_hkd": 91919.07,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 70 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1084",
+    "timestamp": "2026-11-15T02:17:00Z",
+    "amount_hkd": 347841.0,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 55 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1085",
+    "timestamp": "2026-11-28T20:37:00Z",
+    "amount_hkd": 270734.23,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 75 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1086",
+    "timestamp": "2026-11-27T22:47:00Z",
+    "amount_hkd": 213396.04,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 72 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1087",
+    "timestamp": "2026-11-05T05:45:00Z",
+    "amount_hkd": 186966.35,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 62 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1088",
+    "timestamp": "2026-11-21T00:27:00Z",
+    "amount_hkd": 129450.6,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 78 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1089",
+    "timestamp": "2026-11-29T22:12:00Z",
+    "amount_hkd": 345445.55,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 93 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1090",
+    "timestamp": "2026-11-08T10:08:00Z",
+    "amount_hkd": 296741.33,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 43 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1091",
+    "timestamp": "2026-11-25T14:01:00Z",
+    "amount_hkd": 311339.56,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1092",
+    "timestamp": "2026-11-27T03:51:00Z",
+    "amount_hkd": 27763.76,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 39 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1093",
+    "timestamp": "2026-11-12T03:54:00Z",
+    "amount_hkd": 292944.07,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 52 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1094",
+    "timestamp": "2026-11-02T21:36:00Z",
+    "amount_hkd": 306970.32,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 18 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1095",
+    "timestamp": "2026-11-14T05:08:00Z",
+    "amount_hkd": 72679.04,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 20 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1096",
+    "timestamp": "2026-11-11T17:35:00Z",
+    "amount_hkd": 175846.76,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1097",
+    "timestamp": "2026-11-25T00:52:00Z",
+    "amount_hkd": 74482.25,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 83 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1098",
+    "timestamp": "2026-11-11T10:19:00Z",
+    "amount_hkd": 97400.06,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 96 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1099",
+    "timestamp": "2026-11-19T17:30:00Z",
+    "amount_hkd": 205656.14,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 16 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1100",
+    "timestamp": "2026-11-30T09:27:00Z",
+    "amount_hkd": 218540.5,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1101",
+    "timestamp": "2026-11-12T12:52:00Z",
+    "amount_hkd": 197122.87,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 13 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1102",
+    "timestamp": "2026-11-02T01:56:00Z",
+    "amount_hkd": 21856.29,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1103",
+    "timestamp": "2026-11-17T01:58:00Z",
+    "amount_hkd": 163369.84,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 19 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1104",
+    "timestamp": "2026-11-26T20:29:00Z",
+    "amount_hkd": 26787.22,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 51 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1105",
+    "timestamp": "2026-11-07T10:43:00Z",
+    "amount_hkd": 129777.34,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 93 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1106",
+    "timestamp": "2026-11-19T07:57:00Z",
+    "amount_hkd": 49305.41,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 61 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1107",
+    "timestamp": "2026-11-04T10:59:00Z",
+    "amount_hkd": 222957.47,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 97 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1108",
+    "timestamp": "2026-11-04T06:20:00Z",
+    "amount_hkd": 230872.76,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 72 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1109",
+    "timestamp": "2026-11-13T22:28:00Z",
+    "amount_hkd": 57987.73,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 21 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1110",
+    "timestamp": "2026-11-16T04:10:00Z",
+    "amount_hkd": 269737.33,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 82 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1111",
+    "timestamp": "2026-11-03T13:47:00Z",
+    "amount_hkd": 124613.38,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 48 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1112",
+    "timestamp": "2026-11-03T00:52:00Z",
+    "amount_hkd": 145988.01,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 45 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1113",
+    "timestamp": "2026-11-14T19:20:00Z",
+    "amount_hkd": 143237.19,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1114",
+    "timestamp": "2026-11-08T17:36:00Z",
+    "amount_hkd": 62765.95,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 57 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1115",
+    "timestamp": "2026-11-08T18:42:00Z",
+    "amount_hkd": 297209.36,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 31 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1116",
+    "timestamp": "2026-11-30T09:01:00Z",
+    "amount_hkd": 231649.93,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1117",
+    "timestamp": "2026-11-10T07:26:00Z",
+    "amount_hkd": 313837.39,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 53 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1118",
+    "timestamp": "2026-11-28T20:47:00Z",
+    "amount_hkd": 175671.12,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 32 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1119",
+    "timestamp": "2026-11-10T20:15:00Z",
+    "amount_hkd": 178117.51,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 30 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1120",
+    "timestamp": "2026-11-27T02:17:00Z",
+    "amount_hkd": 254959.41,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1121",
+    "timestamp": "2026-11-07T09:39:00Z",
+    "amount_hkd": 149271.37,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 98 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1122",
+    "timestamp": "2026-11-15T16:41:00Z",
+    "amount_hkd": 160136.25,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 31 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1123",
+    "timestamp": "2026-11-11T07:40:00Z",
+    "amount_hkd": 220400.43,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 27 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1124",
+    "timestamp": "2026-11-15T07:25:00Z",
+    "amount_hkd": 273821.59,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 71 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1125",
+    "timestamp": "2026-11-26T08:29:00Z",
+    "amount_hkd": 65126.3,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 33 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1126",
+    "timestamp": "2026-11-30T23:50:00Z",
+    "amount_hkd": 107331.23,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1127",
+    "timestamp": "2026-11-18T12:12:00Z",
+    "amount_hkd": 321547.81,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 44 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1128",
+    "timestamp": "2026-11-09T00:19:00Z",
+    "amount_hkd": 101240.13,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 58 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1129",
+    "timestamp": "2026-11-24T15:04:00Z",
+    "amount_hkd": 296815.43,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 75 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1130",
+    "timestamp": "2026-12-01T09:05:00Z",
+    "amount_hkd": 123671.2,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 81 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1131",
+    "timestamp": "2026-11-29T07:51:00Z",
+    "amount_hkd": 149533.82,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1132",
+    "timestamp": "2026-11-04T08:56:00Z",
+    "amount_hkd": 130903.45,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 86 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1133",
+    "timestamp": "2026-11-05T00:39:00Z",
+    "amount_hkd": 299083.72,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 84 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1134",
+    "timestamp": "2026-11-23T23:30:00Z",
+    "amount_hkd": 237051.03,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 68 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1135",
+    "timestamp": "2026-11-25T07:45:00Z",
+    "amount_hkd": 261084.19,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 74 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1136",
+    "timestamp": "2026-12-01T03:01:00Z",
+    "amount_hkd": 182979.87,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1137",
+    "timestamp": "2026-11-19T21:53:00Z",
+    "amount_hkd": 85290.4,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 50 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1138",
+    "timestamp": "2026-11-30T04:12:00Z",
+    "amount_hkd": 315887.92,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 31 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1139",
+    "timestamp": "2026-11-06T11:50:00Z",
+    "amount_hkd": 304409.03,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 33 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1140",
+    "timestamp": "2026-11-09T12:11:00Z",
+    "amount_hkd": 263676.56,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 17 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1141",
+    "timestamp": "2026-11-06T23:31:00Z",
+    "amount_hkd": 308209.63,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 18 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1142",
+    "timestamp": "2026-11-10T21:24:00Z",
+    "amount_hkd": 316268.87,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1143",
+    "timestamp": "2026-11-15T08:48:00Z",
+    "amount_hkd": 204770.15,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1144",
+    "timestamp": "2026-11-13T10:29:00Z",
+    "amount_hkd": 171341.82,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 87 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1145",
+    "timestamp": "2026-11-29T19:46:00Z",
+    "amount_hkd": 123331.38,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 43 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1146",
+    "timestamp": "2026-11-03T00:37:00Z",
+    "amount_hkd": 254074.9,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 7 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1147",
+    "timestamp": "2026-11-17T18:13:00Z",
+    "amount_hkd": 222167.41,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 12 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1148",
+    "timestamp": "2026-11-04T18:26:00Z",
+    "amount_hkd": 267465.11,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 45 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1149",
+    "timestamp": "2026-11-16T20:52:00Z",
+    "amount_hkd": 165650.45,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 93 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1150",
+    "timestamp": "2026-11-11T20:27:00Z",
+    "amount_hkd": 165926.7,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 3 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1151",
+    "timestamp": "2026-11-14T14:11:00Z",
+    "amount_hkd": 28337.91,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 19 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1152",
+    "timestamp": "2026-11-29T12:40:00Z",
+    "amount_hkd": 55078.65,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1153",
+    "timestamp": "2026-11-15T09:14:00Z",
+    "amount_hkd": 266030.19,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 77 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1154",
+    "timestamp": "2026-11-12T04:30:00Z",
+    "amount_hkd": 302471.64,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 4 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1155",
+    "timestamp": "2026-11-14T14:31:00Z",
+    "amount_hkd": 27667.82,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 45 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1156",
+    "timestamp": "2026-11-12T23:16:00Z",
+    "amount_hkd": 173916.57,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1157",
+    "timestamp": "2026-11-21T22:06:00Z",
+    "amount_hkd": 70236.27,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 38 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1158",
+    "timestamp": "2026-11-10T07:16:00Z",
+    "amount_hkd": 89684.54,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 50 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1159",
+    "timestamp": "2026-11-04T04:30:00Z",
+    "amount_hkd": 148573.34,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 66 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1160",
+    "timestamp": "2026-11-04T20:26:00Z",
+    "amount_hkd": 280134.74,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 73 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1161",
+    "timestamp": "2026-11-10T07:53:00Z",
+    "amount_hkd": 58535.69,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1162",
+    "timestamp": "2026-11-07T13:29:00Z",
+    "amount_hkd": 296871.48,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 49 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1163",
+    "timestamp": "2026-11-27T08:55:00Z",
+    "amount_hkd": 267245.35,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 77 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1164",
+    "timestamp": "2026-11-26T21:38:00Z",
+    "amount_hkd": 339644.19,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 83 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1165",
+    "timestamp": "2026-11-16T09:34:00Z",
+    "amount_hkd": 176652.07,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 55 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1166",
+    "timestamp": "2026-11-21T00:21:00Z",
+    "amount_hkd": 249535.22,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1167",
+    "timestamp": "2026-11-22T21:45:00Z",
+    "amount_hkd": 144519.9,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1168",
+    "timestamp": "2026-11-06T02:04:00Z",
+    "amount_hkd": 337497.88,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 7 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1169",
+    "timestamp": "2026-11-09T19:44:00Z",
+    "amount_hkd": 135964.86,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1170",
+    "timestamp": "2026-11-08T02:02:00Z",
+    "amount_hkd": 207973.82,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 57 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1171",
+    "timestamp": "2026-11-25T17:32:00Z",
+    "amount_hkd": 161360.17,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 18 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1172",
+    "timestamp": "2026-11-19T00:53:00Z",
+    "amount_hkd": 144420.21,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 19 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1173",
+    "timestamp": "2026-11-05T23:05:00Z",
+    "amount_hkd": 162633.22,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 91 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1174",
+    "timestamp": "2026-11-28T13:44:00Z",
+    "amount_hkd": 192326.17,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1175",
+    "timestamp": "2026-11-04T14:15:00Z",
+    "amount_hkd": 289497.77,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 10 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1176",
+    "timestamp": "2026-11-09T10:51:00Z",
+    "amount_hkd": 26393.93,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 75 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1177",
+    "timestamp": "2026-11-14T03:11:00Z",
+    "amount_hkd": 101022.03,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 72 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1178",
+    "timestamp": "2026-11-28T10:15:00Z",
+    "amount_hkd": 99556.85,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 50 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1179",
+    "timestamp": "2026-11-17T20:03:00Z",
+    "amount_hkd": 315693.06,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 37 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1180",
+    "timestamp": "2026-11-19T18:28:00Z",
+    "amount_hkd": 265570.95,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1181",
+    "timestamp": "2026-11-14T21:55:00Z",
+    "amount_hkd": 89319.12,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 25 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1182",
+    "timestamp": "2026-11-16T19:47:00Z",
+    "amount_hkd": 51129.89,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 67 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1183",
+    "timestamp": "2026-11-25T03:26:00Z",
+    "amount_hkd": 161551.65,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1184",
+    "timestamp": "2026-11-06T23:59:00Z",
+    "amount_hkd": 329861.25,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1185",
+    "timestamp": "2026-11-06T13:08:00Z",
+    "amount_hkd": 91673.1,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 41 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1186",
+    "timestamp": "2026-11-04T21:11:00Z",
+    "amount_hkd": 234744.53,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1187",
+    "timestamp": "2026-11-29T14:12:00Z",
+    "amount_hkd": 77816.05,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1188",
+    "timestamp": "2026-11-06T18:36:00Z",
+    "amount_hkd": 343332.65,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 16 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1189",
+    "timestamp": "2026-11-28T15:05:00Z",
+    "amount_hkd": 39326.94,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 36 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1190",
+    "timestamp": "2026-11-10T00:07:00Z",
+    "amount_hkd": 124842.36,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1191",
+    "timestamp": "2026-11-11T02:59:00Z",
+    "amount_hkd": 155557.18,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1192",
+    "timestamp": "2026-11-03T16:09:00Z",
+    "amount_hkd": 200425.35,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 31 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1193",
+    "timestamp": "2026-11-17T08:40:00Z",
+    "amount_hkd": 85104.66,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1194",
+    "timestamp": "2026-11-23T05:48:00Z",
+    "amount_hkd": 217193.49,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 57 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1195",
+    "timestamp": "2026-11-12T14:27:00Z",
+    "amount_hkd": 289995.17,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 48 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1196",
+    "timestamp": "2026-11-29T00:01:00Z",
+    "amount_hkd": 318116.26,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 100 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1197",
+    "timestamp": "2026-11-07T23:43:00Z",
+    "amount_hkd": 300435.22,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 83 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1198",
+    "timestamp": "2026-11-05T18:58:00Z",
+    "amount_hkd": 294961.0,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 20 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1199",
+    "timestamp": "2026-11-13T02:44:00Z",
+    "amount_hkd": 121091.1,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 34 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1200",
+    "timestamp": "2026-11-17T14:37:00Z",
+    "amount_hkd": 231326.05,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 47 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1201",
+    "timestamp": "2026-11-19T20:19:00Z",
+    "amount_hkd": 264962.31,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 20 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1202",
+    "timestamp": "2026-11-07T01:41:00Z",
+    "amount_hkd": 261215.36,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 12 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1203",
+    "timestamp": "2026-11-15T22:20:00Z",
+    "amount_hkd": 243939.34,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 82 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1204",
+    "timestamp": "2026-11-19T03:57:00Z",
+    "amount_hkd": 92492.58,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 19 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1205",
+    "timestamp": "2026-11-05T23:31:00Z",
+    "amount_hkd": 77921.52,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 24 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1206",
+    "timestamp": "2026-11-23T23:17:00Z",
+    "amount_hkd": 68387.65,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 46 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1207",
+    "timestamp": "2026-11-29T21:36:00Z",
+    "amount_hkd": 268340.1,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 81 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1208",
+    "timestamp": "2026-11-30T00:05:00Z",
+    "amount_hkd": 58519.38,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 38 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1209",
+    "timestamp": "2026-11-13T11:49:00Z",
+    "amount_hkd": 307668.82,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 72 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1210",
+    "timestamp": "2026-11-12T19:16:00Z",
+    "amount_hkd": 51231.3,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 98 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1211",
+    "timestamp": "2026-11-28T06:22:00Z",
+    "amount_hkd": 241581.07,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 96 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1212",
+    "timestamp": "2026-11-22T13:17:00Z",
+    "amount_hkd": 130946.91,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 71 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1213",
+    "timestamp": "2026-11-18T08:59:00Z",
+    "amount_hkd": 84635.99,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 49 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1214",
+    "timestamp": "2026-11-14T13:56:00Z",
+    "amount_hkd": 132279.23,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 4 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1215",
+    "timestamp": "2026-11-02T10:18:00Z",
+    "amount_hkd": 168486.25,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 51 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1216",
+    "timestamp": "2026-11-07T12:11:00Z",
+    "amount_hkd": 96004.15,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1217",
+    "timestamp": "2026-11-23T02:42:00Z",
+    "amount_hkd": 290300.38,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 5 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1218",
+    "timestamp": "2026-11-19T09:48:00Z",
+    "amount_hkd": 260202.12,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 37 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1219",
+    "timestamp": "2026-11-14T21:16:00Z",
+    "amount_hkd": 340399.64,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 52 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1220",
+    "timestamp": "2026-11-17T10:39:00Z",
+    "amount_hkd": 200268.81,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 2 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1221",
+    "timestamp": "2026-11-02T12:36:00Z",
+    "amount_hkd": 236376.84,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 13 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1222",
+    "timestamp": "2026-11-12T07:20:00Z",
+    "amount_hkd": 237536.92,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 90 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1223",
+    "timestamp": "2026-11-17T12:08:00Z",
+    "amount_hkd": 137302.01,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1224",
+    "timestamp": "2026-11-08T10:23:00Z",
+    "amount_hkd": 66476.65,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 9 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1225",
+    "timestamp": "2026-11-26T12:05:00Z",
+    "amount_hkd": 95265.92,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 62 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1226",
+    "timestamp": "2026-11-20T21:47:00Z",
+    "amount_hkd": 131709.65,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1227",
+    "timestamp": "2026-11-11T12:12:00Z",
+    "amount_hkd": 255872.55,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 3 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1228",
+    "timestamp": "2026-11-09T04:45:00Z",
+    "amount_hkd": 317766.56,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1229",
+    "timestamp": "2026-11-04T19:31:00Z",
+    "amount_hkd": 144432.68,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 91 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1230",
+    "timestamp": "2026-11-27T23:16:00Z",
+    "amount_hkd": 201566.65,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 55 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1231",
+    "timestamp": "2026-11-08T05:09:00Z",
+    "amount_hkd": 151569.85,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 76 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1232",
+    "timestamp": "2026-11-12T22:04:00Z",
+    "amount_hkd": 125571.21,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 56 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1233",
+    "timestamp": "2026-11-21T12:24:00Z",
+    "amount_hkd": 141418.63,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1234",
+    "timestamp": "2026-11-16T18:21:00Z",
+    "amount_hkd": 35137.14,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 84 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1235",
+    "timestamp": "2026-11-04T10:02:00Z",
+    "amount_hkd": 241198.51,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 15 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1236",
+    "timestamp": "2026-11-04T19:23:00Z",
+    "amount_hkd": 10200.41,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 6 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1237",
+    "timestamp": "2026-11-22T17:12:00Z",
+    "amount_hkd": 124195.36,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 65 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1238",
+    "timestamp": "2026-11-30T22:17:00Z",
+    "amount_hkd": 205493.42,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 41 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1239",
+    "timestamp": "2026-11-13T21:50:00Z",
+    "amount_hkd": 184001.49,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 98 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1240",
+    "timestamp": "2026-11-09T19:38:00Z",
+    "amount_hkd": 284558.49,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 51 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1241",
+    "timestamp": "2026-11-30T12:04:00Z",
+    "amount_hkd": 42551.77,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 34 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1242",
+    "timestamp": "2026-11-15T19:30:00Z",
+    "amount_hkd": 236883.72,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 80 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1243",
+    "timestamp": "2026-11-27T15:32:00Z",
+    "amount_hkd": 241387.07,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 32 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1244",
+    "timestamp": "2026-11-26T23:51:00Z",
+    "amount_hkd": 228988.05,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1245",
+    "timestamp": "2026-11-20T01:24:00Z",
+    "amount_hkd": 324027.85,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 14 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1246",
+    "timestamp": "2026-11-08T06:17:00Z",
+    "amount_hkd": 349428.75,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 56 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1247",
+    "timestamp": "2026-11-25T10:58:00Z",
+    "amount_hkd": 215730.68,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 14 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1248",
+    "timestamp": "2026-11-11T11:06:00Z",
+    "amount_hkd": 327045.33,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 69 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1249",
+    "timestamp": "2026-11-15T09:55:00Z",
+    "amount_hkd": 233773.38,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 20 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1250",
+    "timestamp": "2026-11-20T21:06:00Z",
+    "amount_hkd": 67375.43,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 87 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1251",
+    "timestamp": "2026-11-14T09:38:00Z",
+    "amount_hkd": 237593.95,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 84 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1252",
+    "timestamp": "2026-11-23T09:04:00Z",
+    "amount_hkd": 330008.46,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 92 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1253",
+    "timestamp": "2026-11-09T03:45:00Z",
+    "amount_hkd": 217002.13,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1254",
+    "timestamp": "2026-11-24T23:00:00Z",
+    "amount_hkd": 145955.63,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 71 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1255",
+    "timestamp": "2026-11-20T17:48:00Z",
+    "amount_hkd": 189718.66,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 2 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1256",
+    "timestamp": "2026-11-12T13:35:00Z",
+    "amount_hkd": 217511.93,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1257",
+    "timestamp": "2026-11-29T04:57:00Z",
+    "amount_hkd": 240633.05,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1258",
+    "timestamp": "2026-11-07T15:08:00Z",
+    "amount_hkd": 61920.69,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 84 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1259",
+    "timestamp": "2026-11-29T06:49:00Z",
+    "amount_hkd": 299420.51,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 76 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1260",
+    "timestamp": "2026-11-20T05:47:00Z",
+    "amount_hkd": 336093.02,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 18 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1261",
+    "timestamp": "2026-11-18T18:01:00Z",
+    "amount_hkd": 14545.43,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 50 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1262",
+    "timestamp": "2026-11-28T15:49:00Z",
+    "amount_hkd": 317978.07,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 88 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1263",
+    "timestamp": "2026-11-20T23:10:00Z",
+    "amount_hkd": 248896.82,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 20 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1264",
+    "timestamp": "2026-11-26T09:59:00Z",
+    "amount_hkd": 26868.69,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 92 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1265",
+    "timestamp": "2026-11-20T13:04:00Z",
+    "amount_hkd": 240839.02,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 89 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1266",
+    "timestamp": "2026-11-13T02:27:00Z",
+    "amount_hkd": 105436.86,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1267",
+    "timestamp": "2026-11-23T07:14:00Z",
+    "amount_hkd": 36718.34,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 38 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1268",
+    "timestamp": "2026-11-15T20:05:00Z",
+    "amount_hkd": 45614.74,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 90 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1269",
+    "timestamp": "2026-11-07T19:14:00Z",
+    "amount_hkd": 125933.06,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 38 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1270",
+    "timestamp": "2026-11-25T04:05:00Z",
+    "amount_hkd": 12166.21,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 37 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1271",
+    "timestamp": "2026-11-28T15:30:00Z",
+    "amount_hkd": 243064.45,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 57 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1272",
+    "timestamp": "2026-11-03T20:39:00Z",
+    "amount_hkd": 307907.92,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 45 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1273",
+    "timestamp": "2026-11-20T07:54:00Z",
+    "amount_hkd": 287685.61,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 46 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1274",
+    "timestamp": "2026-11-03T03:20:00Z",
+    "amount_hkd": 82846.1,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1275",
+    "timestamp": "2026-11-10T18:34:00Z",
+    "amount_hkd": 46833.58,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 56 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1276",
+    "timestamp": "2026-11-25T16:42:00Z",
+    "amount_hkd": 58535.37,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1277",
+    "timestamp": "2026-11-26T12:20:00Z",
+    "amount_hkd": 173555.86,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1278",
+    "timestamp": "2026-11-22T03:08:00Z",
+    "amount_hkd": 257250.05,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 2 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1279",
+    "timestamp": "2026-11-13T19:17:00Z",
+    "amount_hkd": 227303.24,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 22 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1280",
+    "timestamp": "2026-11-19T11:49:00Z",
+    "amount_hkd": 37954.0,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 8 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1281",
+    "timestamp": "2026-11-22T09:14:00Z",
+    "amount_hkd": 223302.64,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 98 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1282",
+    "timestamp": "2026-11-19T11:46:00Z",
+    "amount_hkd": 14042.18,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 91 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1283",
+    "timestamp": "2026-11-05T08:46:00Z",
+    "amount_hkd": 175878.39,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 48 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1284",
+    "timestamp": "2026-11-14T06:17:00Z",
+    "amount_hkd": 80666.24,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1285",
+    "timestamp": "2026-11-03T23:37:00Z",
+    "amount_hkd": 99981.54,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 65 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1286",
+    "timestamp": "2026-11-05T06:49:00Z",
+    "amount_hkd": 68416.78,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 41 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1287",
+    "timestamp": "2026-11-22T20:16:00Z",
+    "amount_hkd": 54482.29,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 31 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1288",
+    "timestamp": "2026-11-29T11:49:00Z",
+    "amount_hkd": 233299.05,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 85 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1289",
+    "timestamp": "2026-11-11T12:23:00Z",
+    "amount_hkd": 151796.47,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 100 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1290",
+    "timestamp": "2026-11-26T00:33:00Z",
+    "amount_hkd": 234029.98,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1291",
+    "timestamp": "2026-11-28T01:34:00Z",
+    "amount_hkd": 217964.74,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 31 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1292",
+    "timestamp": "2026-11-06T16:29:00Z",
+    "amount_hkd": 223380.98,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1293",
+    "timestamp": "2026-11-21T21:39:00Z",
+    "amount_hkd": 245743.35,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 78 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1294",
+    "timestamp": "2026-11-25T17:31:00Z",
+    "amount_hkd": 280816.35,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 87 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1295",
+    "timestamp": "2026-11-25T09:38:00Z",
+    "amount_hkd": 29054.7,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 21 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1296",
+    "timestamp": "2026-11-08T03:51:00Z",
+    "amount_hkd": 204755.53,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 12 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1297",
+    "timestamp": "2026-11-22T04:44:00Z",
+    "amount_hkd": 297687.77,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 2 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1298",
+    "timestamp": "2026-11-22T10:58:00Z",
+    "amount_hkd": 303638.99,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 80 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1299",
+    "timestamp": "2026-11-28T19:17:00Z",
+    "amount_hkd": 30315.19,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1300",
+    "timestamp": "2026-11-27T04:59:00Z",
+    "amount_hkd": 193755.9,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 15 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1301",
+    "timestamp": "2026-11-11T01:23:00Z",
+    "amount_hkd": 117665.28,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 48 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1302",
+    "timestamp": "2026-11-28T10:04:00Z",
+    "amount_hkd": 208930.42,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 8 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1303",
+    "timestamp": "2026-11-01T12:38:00Z",
+    "amount_hkd": 14482.87,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 13 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1304",
+    "timestamp": "2026-11-08T03:00:00Z",
+    "amount_hkd": 128225.67,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 54 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1305",
+    "timestamp": "2026-11-20T17:24:00Z",
+    "amount_hkd": 170933.89,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 27 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1306",
+    "timestamp": "2026-11-05T09:43:00Z",
+    "amount_hkd": 82071.32,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1307",
+    "timestamp": "2026-11-02T20:05:00Z",
+    "amount_hkd": 263049.05,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 27 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1308",
+    "timestamp": "2026-11-26T01:38:00Z",
+    "amount_hkd": 149292.92,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 70 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1309",
+    "timestamp": "2026-11-09T04:32:00Z",
+    "amount_hkd": 216510.99,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1310",
+    "timestamp": "2026-11-05T08:59:00Z",
+    "amount_hkd": 28009.6,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 39 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1311",
+    "timestamp": "2026-11-17T17:09:00Z",
+    "amount_hkd": 101846.4,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 59 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1312",
+    "timestamp": "2026-11-07T17:48:00Z",
+    "amount_hkd": 28841.72,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 10 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1313",
+    "timestamp": "2026-11-03T21:34:00Z",
+    "amount_hkd": 244496.63,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 78 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1314",
+    "timestamp": "2026-11-26T10:47:00Z",
+    "amount_hkd": 15068.0,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 68 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1315",
+    "timestamp": "2026-11-16T01:32:00Z",
+    "amount_hkd": 121855.27,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 61 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1316",
+    "timestamp": "2026-11-22T09:55:00Z",
+    "amount_hkd": 194855.2,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 13 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1317",
+    "timestamp": "2026-11-04T05:18:00Z",
+    "amount_hkd": 298156.37,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 73 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1318",
+    "timestamp": "2026-11-06T19:16:00Z",
+    "amount_hkd": 268064.62,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 60 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1319",
+    "timestamp": "2026-11-08T13:24:00Z",
+    "amount_hkd": 187599.71,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 49 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1320",
+    "timestamp": "2026-11-03T18:49:00Z",
+    "amount_hkd": 12629.76,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 51 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1321",
+    "timestamp": "2026-11-01T22:30:00Z",
+    "amount_hkd": 217026.13,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 34 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1322",
+    "timestamp": "2026-12-01T00:33:00Z",
+    "amount_hkd": 84956.2,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1323",
+    "timestamp": "2026-11-17T03:08:00Z",
+    "amount_hkd": 237419.64,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 17 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1324",
+    "timestamp": "2026-11-06T01:01:00Z",
+    "amount_hkd": 57753.8,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 16 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1325",
+    "timestamp": "2026-11-23T20:30:00Z",
+    "amount_hkd": 324094.61,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 51 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1326",
+    "timestamp": "2026-11-28T16:49:00Z",
+    "amount_hkd": 339502.35,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1327",
+    "timestamp": "2026-11-26T04:42:00Z",
+    "amount_hkd": 259749.07,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 37 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1328",
+    "timestamp": "2026-11-29T16:29:00Z",
+    "amount_hkd": 339669.51,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 34 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1329",
+    "timestamp": "2026-11-14T10:32:00Z",
+    "amount_hkd": 78268.84,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 77 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1330",
+    "timestamp": "2026-11-08T19:35:00Z",
+    "amount_hkd": 27129.07,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 72 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1331",
+    "timestamp": "2026-11-07T10:04:00Z",
+    "amount_hkd": 170356.34,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 39 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1332",
+    "timestamp": "2026-11-12T13:17:00Z",
+    "amount_hkd": 215843.73,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 23 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1333",
+    "timestamp": "2026-11-24T19:04:00Z",
+    "amount_hkd": 126602.05,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 46 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1334",
+    "timestamp": "2026-11-21T06:49:00Z",
+    "amount_hkd": 249967.26,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 78 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1335",
+    "timestamp": "2026-11-24T07:29:00Z",
+    "amount_hkd": 247854.96,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 26 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1336",
+    "timestamp": "2026-11-26T16:12:00Z",
+    "amount_hkd": 165977.5,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 72 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1337",
+    "timestamp": "2026-11-02T08:37:00Z",
+    "amount_hkd": 43749.0,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 98 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1338",
+    "timestamp": "2026-11-22T04:34:00Z",
+    "amount_hkd": 321551.9,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 36 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1339",
+    "timestamp": "2026-11-28T13:22:00Z",
+    "amount_hkd": 333428.53,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 76 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1340",
+    "timestamp": "2026-11-07T14:44:00Z",
+    "amount_hkd": 232578.0,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 49 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1341",
+    "timestamp": "2026-11-24T14:32:00Z",
+    "amount_hkd": 139134.0,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 100 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1342",
+    "timestamp": "2026-11-22T13:44:00Z",
+    "amount_hkd": 319117.83,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 12 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1343",
+    "timestamp": "2026-11-14T14:10:00Z",
+    "amount_hkd": 64389.43,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 6 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1344",
+    "timestamp": "2026-11-18T15:09:00Z",
+    "amount_hkd": 330296.31,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 53 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1345",
+    "timestamp": "2026-11-20T04:39:00Z",
+    "amount_hkd": 233344.33,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1346",
+    "timestamp": "2026-11-08T12:59:00Z",
+    "amount_hkd": 232681.12,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 100 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1347",
+    "timestamp": "2026-11-23T21:49:00Z",
+    "amount_hkd": 94527.15,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 24 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1348",
+    "timestamp": "2026-11-29T15:06:00Z",
+    "amount_hkd": 299445.07,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 20 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1349",
+    "timestamp": "2026-11-22T11:26:00Z",
+    "amount_hkd": 312867.76,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 17 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1350",
+    "timestamp": "2026-11-21T05:17:00Z",
+    "amount_hkd": 191251.66,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 54 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1351",
+    "timestamp": "2026-11-19T19:56:00Z",
+    "amount_hkd": 215216.52,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 15 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1352",
+    "timestamp": "2026-11-29T06:49:00Z",
+    "amount_hkd": 128848.74,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 1 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1353",
+    "timestamp": "2026-11-27T17:56:00Z",
+    "amount_hkd": 261673.81,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1354",
+    "timestamp": "2026-11-17T19:07:00Z",
+    "amount_hkd": 11757.6,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1355",
+    "timestamp": "2026-11-24T04:47:00Z",
+    "amount_hkd": 107502.78,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 63 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1356",
+    "timestamp": "2026-11-16T17:44:00Z",
+    "amount_hkd": 286982.86,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 4 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1357",
+    "timestamp": "2026-11-22T14:02:00Z",
+    "amount_hkd": 338346.47,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 15 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1358",
+    "timestamp": "2026-11-11T23:41:00Z",
+    "amount_hkd": 295161.31,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1359",
+    "timestamp": "2026-11-10T21:59:00Z",
+    "amount_hkd": 213055.57,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 14 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1360",
+    "timestamp": "2026-11-21T09:34:00Z",
+    "amount_hkd": 303643.4,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 62 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1361",
+    "timestamp": "2026-11-02T18:40:00Z",
+    "amount_hkd": 284132.88,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 30 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1362",
+    "timestamp": "2026-11-21T10:06:00Z",
+    "amount_hkd": 154938.94,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 32 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1363",
+    "timestamp": "2026-11-20T04:07:00Z",
+    "amount_hkd": 33024.54,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1364",
+    "timestamp": "2026-11-11T07:17:00Z",
+    "amount_hkd": 255939.13,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 95 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1365",
+    "timestamp": "2026-11-21T07:46:00Z",
+    "amount_hkd": 179722.93,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 43 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1366",
+    "timestamp": "2026-11-25T08:31:00Z",
+    "amount_hkd": 198569.19,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 24 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1367",
+    "timestamp": "2026-11-24T11:33:00Z",
+    "amount_hkd": 324796.17,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 24 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1368",
+    "timestamp": "2026-11-27T16:46:00Z",
+    "amount_hkd": 161110.11,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 11 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1369",
+    "timestamp": "2026-11-29T23:41:00Z",
+    "amount_hkd": 220563.91,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 44 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1370",
+    "timestamp": "2026-11-26T22:11:00Z",
+    "amount_hkd": 226585.66,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 56 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1371",
+    "timestamp": "2026-11-27T21:19:00Z",
+    "amount_hkd": 282498.2,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 63 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1372",
+    "timestamp": "2026-11-02T06:47:00Z",
+    "amount_hkd": 322410.1,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 3 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1373",
+    "timestamp": "2026-11-06T11:26:00Z",
+    "amount_hkd": 184945.29,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 95 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1374",
+    "timestamp": "2026-11-12T12:54:00Z",
+    "amount_hkd": 293776.52,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 93 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1375",
+    "timestamp": "2026-11-01T11:13:00Z",
+    "amount_hkd": 344016.11,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 61 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1376",
+    "timestamp": "2026-11-18T03:29:00Z",
+    "amount_hkd": 47093.05,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 83 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1377",
+    "timestamp": "2026-11-28T13:29:00Z",
+    "amount_hkd": 349626.58,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 18 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1378",
+    "timestamp": "2026-11-15T17:55:00Z",
+    "amount_hkd": 347618.42,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 69 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1379",
+    "timestamp": "2026-11-16T20:29:00Z",
+    "amount_hkd": 60162.06,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 65 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1380",
+    "timestamp": "2026-11-26T09:46:00Z",
+    "amount_hkd": 47306.79,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 47 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1381",
+    "timestamp": "2026-11-12T04:31:00Z",
+    "amount_hkd": 338233.12,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 3 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1382",
+    "timestamp": "2026-11-26T05:19:00Z",
+    "amount_hkd": 171596.57,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 74 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1383",
+    "timestamp": "2026-11-12T13:22:00Z",
+    "amount_hkd": 26682.75,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 5 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1384",
+    "timestamp": "2026-11-01T18:28:00Z",
+    "amount_hkd": 205249.28,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 87 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1385",
+    "timestamp": "2026-11-04T06:44:00Z",
+    "amount_hkd": 328729.65,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 70 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1386",
+    "timestamp": "2026-11-11T22:06:00Z",
+    "amount_hkd": 13259.4,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 91 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1387",
+    "timestamp": "2026-11-15T17:22:00Z",
+    "amount_hkd": 281974.25,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 90 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1388",
+    "timestamp": "2026-11-30T04:43:00Z",
+    "amount_hkd": 262559.77,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 53 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1389",
+    "timestamp": "2026-11-26T14:33:00Z",
+    "amount_hkd": 337529.05,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 13 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1390",
+    "timestamp": "2026-11-19T21:33:00Z",
+    "amount_hkd": 275444.42,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 74 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1391",
+    "timestamp": "2026-11-26T11:30:00Z",
+    "amount_hkd": 22220.03,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 80 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1392",
+    "timestamp": "2026-11-06T15:08:00Z",
+    "amount_hkd": 279348.13,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1393",
+    "timestamp": "2026-11-28T08:17:00Z",
+    "amount_hkd": 160237.19,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 48 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1394",
+    "timestamp": "2026-11-30T21:13:00Z",
+    "amount_hkd": 322281.56,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 12 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1395",
+    "timestamp": "2026-12-01T09:17:00Z",
+    "amount_hkd": 232274.15,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 52 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1396",
+    "timestamp": "2026-11-03T19:43:00Z",
+    "amount_hkd": 150656.62,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 96 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1397",
+    "timestamp": "2026-11-25T10:05:00Z",
+    "amount_hkd": 281390.13,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1398",
+    "timestamp": "2026-11-05T19:08:00Z",
+    "amount_hkd": 211820.11,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 17 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1399",
+    "timestamp": "2026-11-05T13:57:00Z",
+    "amount_hkd": 153768.88,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 50 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1400",
+    "timestamp": "2026-11-23T08:32:00Z",
+    "amount_hkd": 108033.58,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 48 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1401",
+    "timestamp": "2026-11-02T23:53:00Z",
+    "amount_hkd": 239861.97,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 65 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1402",
+    "timestamp": "2026-11-23T08:10:00Z",
+    "amount_hkd": 297875.06,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 10 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1403",
+    "timestamp": "2026-11-24T04:18:00Z",
+    "amount_hkd": 206069.94,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 14 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1404",
+    "timestamp": "2026-11-10T07:54:00Z",
+    "amount_hkd": 271749.95,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 86 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1405",
+    "timestamp": "2026-11-25T01:35:00Z",
+    "amount_hkd": 289728.11,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 93 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1406",
+    "timestamp": "2026-11-29T02:51:00Z",
+    "amount_hkd": 232422.72,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 21 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1407",
+    "timestamp": "2026-11-25T11:12:00Z",
+    "amount_hkd": 268105.2,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 89 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1408",
+    "timestamp": "2026-11-27T00:55:00Z",
+    "amount_hkd": 32221.28,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 31 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1409",
+    "timestamp": "2026-11-03T21:41:00Z",
+    "amount_hkd": 108662.99,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 34 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1410",
+    "timestamp": "2026-11-07T03:53:00Z",
+    "amount_hkd": 127068.91,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 27 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1411",
+    "timestamp": "2026-11-08T13:17:00Z",
+    "amount_hkd": 341896.85,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 21 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1412",
+    "timestamp": "2026-11-02T21:28:00Z",
+    "amount_hkd": 312914.03,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1413",
+    "timestamp": "2026-11-14T19:53:00Z",
+    "amount_hkd": 101860.03,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 49 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1414",
+    "timestamp": "2026-11-12T10:38:00Z",
+    "amount_hkd": 244551.94,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 20 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1415",
+    "timestamp": "2026-11-20T23:19:00Z",
+    "amount_hkd": 89745.2,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 62 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1416",
+    "timestamp": "2026-11-14T09:45:00Z",
+    "amount_hkd": 128183.26,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 78 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1417",
+    "timestamp": "2026-11-19T10:10:00Z",
+    "amount_hkd": 231075.31,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 26 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1418",
+    "timestamp": "2026-11-30T09:09:00Z",
+    "amount_hkd": 24253.05,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 57 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1419",
+    "timestamp": "2026-11-27T08:29:00Z",
+    "amount_hkd": 303319.64,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 19 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1420",
+    "timestamp": "2026-11-17T10:41:00Z",
+    "amount_hkd": 325840.91,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 30 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1421",
+    "timestamp": "2026-11-14T13:07:00Z",
+    "amount_hkd": 243042.6,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 88 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1422",
+    "timestamp": "2026-11-28T17:56:00Z",
+    "amount_hkd": 19220.22,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 22 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1423",
+    "timestamp": "2026-11-24T13:24:00Z",
+    "amount_hkd": 249998.84,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 53 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1424",
+    "timestamp": "2026-11-10T22:49:00Z",
+    "amount_hkd": 72575.12,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 21 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1425",
+    "timestamp": "2026-11-29T01:07:00Z",
+    "amount_hkd": 327838.14,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 45 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1426",
+    "timestamp": "2026-11-21T17:39:00Z",
+    "amount_hkd": 85720.43,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 28 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1427",
+    "timestamp": "2026-11-22T22:06:00Z",
+    "amount_hkd": 259949.8,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 80 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1428",
+    "timestamp": "2026-11-16T15:52:00Z",
+    "amount_hkd": 293627.56,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 32 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1429",
+    "timestamp": "2026-11-07T15:00:00Z",
+    "amount_hkd": 215284.79,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 64 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1430",
+    "timestamp": "2026-11-15T02:27:00Z",
+    "amount_hkd": 317087.56,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 24 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1431",
+    "timestamp": "2026-11-14T09:56:00Z",
+    "amount_hkd": 111573.45,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 5 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1432",
+    "timestamp": "2026-11-03T06:18:00Z",
+    "amount_hkd": 338158.23,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 56 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1433",
+    "timestamp": "2026-11-28T06:42:00Z",
+    "amount_hkd": 97457.11,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 25 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1434",
+    "timestamp": "2026-11-12T04:52:00Z",
+    "amount_hkd": 102172.13,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 29 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1435",
+    "timestamp": "2026-11-20T02:42:00Z",
+    "amount_hkd": 19995.14,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 17 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1436",
+    "timestamp": "2026-11-29T19:55:00Z",
+    "amount_hkd": 134205.6,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 78 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1437",
+    "timestamp": "2026-11-08T17:32:00Z",
+    "amount_hkd": 289878.94,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 76 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1438",
+    "timestamp": "2026-11-27T03:31:00Z",
+    "amount_hkd": 10875.04,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 15 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1439",
+    "timestamp": "2026-11-09T07:57:00Z",
+    "amount_hkd": 22770.57,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 58 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1440",
+    "timestamp": "2026-11-02T08:52:00Z",
+    "amount_hkd": 103278.1,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 3 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1441",
+    "timestamp": "2026-11-09T02:01:00Z",
+    "amount_hkd": 84867.39,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 68 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1442",
+    "timestamp": "2026-11-28T01:01:00Z",
+    "amount_hkd": 16952.87,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 82 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1443",
+    "timestamp": "2026-11-08T13:54:00Z",
+    "amount_hkd": 256115.8,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 43 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1444",
+    "timestamp": "2026-11-25T08:53:00Z",
+    "amount_hkd": 88639.01,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1445",
+    "timestamp": "2026-11-25T09:46:00Z",
+    "amount_hkd": 177434.74,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 53 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1446",
+    "timestamp": "2026-11-08T20:43:00Z",
+    "amount_hkd": 106307.25,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 44 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1447",
+    "timestamp": "2026-11-07T19:55:00Z",
+    "amount_hkd": 162531.84,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 78 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1448",
+    "timestamp": "2026-11-16T02:00:00Z",
+    "amount_hkd": 345617.03,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 81 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1449",
+    "timestamp": "2026-11-08T22:31:00Z",
+    "amount_hkd": 77445.19,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 26 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1450",
+    "timestamp": "2026-11-14T19:29:00Z",
+    "amount_hkd": 83929.26,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 21 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1451",
+    "timestamp": "2026-11-16T18:49:00Z",
+    "amount_hkd": 112410.69,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 88 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1452",
+    "timestamp": "2026-11-18T20:57:00Z",
+    "amount_hkd": 154439.56,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 52 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1453",
+    "timestamp": "2026-11-12T14:36:00Z",
+    "amount_hkd": 31868.02,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 10 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1454",
+    "timestamp": "2026-11-12T18:35:00Z",
+    "amount_hkd": 246455.8,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 39 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1455",
+    "timestamp": "2026-11-08T13:05:00Z",
+    "amount_hkd": 238559.14,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 43 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1456",
+    "timestamp": "2026-11-10T11:05:00Z",
+    "amount_hkd": 27050.34,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 85 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1457",
+    "timestamp": "2026-11-24T19:57:00Z",
+    "amount_hkd": 93156.83,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 100 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1458",
+    "timestamp": "2026-11-26T11:20:00Z",
+    "amount_hkd": 129979.26,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 61 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1459",
+    "timestamp": "2026-11-25T17:54:00Z",
+    "amount_hkd": 340743.68,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 85 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1460",
+    "timestamp": "2026-11-16T12:58:00Z",
+    "amount_hkd": 44666.94,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 74 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1461",
+    "timestamp": "2026-11-24T18:00:00Z",
+    "amount_hkd": 323675.03,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 54 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1462",
+    "timestamp": "2026-11-07T17:23:00Z",
+    "amount_hkd": 45720.73,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 70 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1463",
+    "timestamp": "2026-11-30T17:02:00Z",
+    "amount_hkd": 44119.94,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 74 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1464",
+    "timestamp": "2026-11-16T19:37:00Z",
+    "amount_hkd": 263873.38,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 95 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1465",
+    "timestamp": "2026-11-30T00:30:00Z",
+    "amount_hkd": 271518.21,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 16 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1466",
+    "timestamp": "2026-11-29T08:10:00Z",
+    "amount_hkd": 206754.36,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 40 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1467",
+    "timestamp": "2026-11-22T10:36:00Z",
+    "amount_hkd": 92390.23,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 36 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1468",
+    "timestamp": "2026-11-02T17:21:00Z",
+    "amount_hkd": 314071.48,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 21 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1469",
+    "timestamp": "2026-11-15T04:31:00Z",
+    "amount_hkd": 257099.95,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 37 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1470",
+    "timestamp": "2026-11-23T03:41:00Z",
+    "amount_hkd": 116552.91,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 46 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1471",
+    "timestamp": "2026-11-23T05:57:00Z",
+    "amount_hkd": 190870.41,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 58 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1472",
+    "timestamp": "2026-11-23T04:48:00Z",
+    "amount_hkd": 328517.95,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 44 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1473",
+    "timestamp": "2026-11-15T09:15:00Z",
+    "amount_hkd": 140099.83,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 91 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1474",
+    "timestamp": "2026-11-15T01:26:00Z",
+    "amount_hkd": 188924.58,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 79 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1475",
+    "timestamp": "2026-11-21T19:06:00Z",
+    "amount_hkd": 142575.97,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 5 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1476",
+    "timestamp": "2026-12-01T03:07:00Z",
+    "amount_hkd": 86372.51,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 66 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1477",
+    "timestamp": "2026-11-04T18:48:00Z",
+    "amount_hkd": 74749.37,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 42 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1478",
+    "timestamp": "2026-11-05T08:59:00Z",
+    "amount_hkd": 281490.8,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 7 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1479",
+    "timestamp": "2026-11-15T15:37:00Z",
+    "amount_hkd": 221270.47,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 92 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1480",
+    "timestamp": "2026-11-08T12:52:00Z",
+    "amount_hkd": 294761.19,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 29 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1481",
+    "timestamp": "2026-11-01T13:07:00Z",
+    "amount_hkd": 119326.52,
+    "direction": "OUTFLOW",
+    "counterparty": "Supplier/Client 56 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1482",
+    "timestamp": "2026-11-18T19:16:00Z",
+    "amount_hkd": 122761.05,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 37 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1483",
+    "timestamp": "2026-11-08T18:38:00Z",
+    "amount_hkd": 133277.74,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 3 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-NORM-1484",
+    "timestamp": "2026-11-07T08:09:00Z",
+    "amount_hkd": 71636.31,
+    "direction": "INFLOW",
+    "counterparty": "Supplier/Client 94 (HK)",
+    "counterparty_bank": "Standard Chartered HK",
+    "is_suspicious_ground_truth": false
+  },
+  {
+    "tx_id": "TX-SUSP-9000",
+    "timestamp": "2026-11-28T16:19:00Z",
+    "amount_hkd": 4877010.95,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity A (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9001",
+    "timestamp": "2026-12-01T18:17:00Z",
+    "amount_hkd": 4938171.06,
+    "direction": "OUTFLOW",
+    "counterparty": "Offshore Shell Entity B (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9002",
+    "timestamp": "2026-11-28T13:19:00Z",
+    "amount_hkd": 4976486.83,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity C (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9003",
+    "timestamp": "2026-11-28T15:32:00Z",
+    "amount_hkd": 4986151.69,
+    "direction": "OUTFLOW",
+    "counterparty": "Offshore Shell Entity D (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9004",
+    "timestamp": "2026-11-28T18:59:00Z",
+    "amount_hkd": 4886037.89,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity E (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9005",
+    "timestamp": "2026-12-01T18:31:00Z",
+    "amount_hkd": 4859205.7,
+    "direction": "OUTFLOW",
+    "counterparty": "Offshore Shell Entity F (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9006",
+    "timestamp": "2026-12-01T19:44:00Z",
+    "amount_hkd": 4880505.33,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity G (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9007",
+    "timestamp": "2026-11-27T16:24:00Z",
+    "amount_hkd": 4878921.71,
+    "direction": "OUTFLOW",
+    "counterparty": "Offshore Shell Entity H (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9008",
+    "timestamp": "2026-11-26T18:46:00Z",
+    "amount_hkd": 4991895.09,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity I (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9009",
+    "timestamp": "2026-11-29T15:47:00Z",
+    "amount_hkd": 4990072.49,
+    "direction": "OUTFLOW",
+    "counterparty": "Offshore Shell Entity J (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9010",
+    "timestamp": "2026-11-26T12:36:00Z",
+    "amount_hkd": 4971487.38,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity K (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9011",
+    "timestamp": "2026-11-27T09:13:00Z",
+    "amount_hkd": 4896837.16,
+    "direction": "OUTFLOW",
+    "counterparty": "Offshore Shell Entity L (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9012",
+    "timestamp": "2026-12-01T09:48:00Z",
+    "amount_hkd": 4846799.9,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity M (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9013",
+    "timestamp": "2026-11-26T13:18:00Z",
+    "amount_hkd": 4991037.28,
+    "direction": "OUTFLOW",
+    "counterparty": "Offshore Shell Entity N (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  },
+  {
+    "tx_id": "TX-SUSP-9014",
+    "timestamp": "2026-11-28T11:36:00Z",
+    "amount_hkd": 4845514.22,
+    "direction": "INFLOW",
+    "counterparty": "Offshore Shell Entity O (Cayman/BVI)",
+    "counterparty_bank": "Global Trust Offshore Bank",
+    "is_suspicious_ground_truth": true
+  }
+]

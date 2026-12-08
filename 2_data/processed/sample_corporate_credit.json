@@ -1,0 +1,38 @@
+[
+  {
+    "company_id": "HK-CORP-98765",
+    "name": "Asia Apex Logistics Ltd.",
+    "revenue": 120000000.0,
+    "ebitda": 18500000.0,
+    "total_assets": 95000000.0,
+    "total_liabilities": 42000000.0,
+    "cash": 12500000.0,
+    "short_term_debt": 8000000.0,
+    "long_term_debt": 15000000.0,
+    "interest_expense": 2100000.0
+  },
+  {
+    "company_id": "HK-CORP-11223",
+    "name": "Victoria Harbor Tech Solutions",
+    "revenue": 45000000.0,
+    "ebitda": 9200000.0,
+    "total_assets": 38000000.0,
+    "total_liabilities": 12000000.0,
+    "cash": 15000000.0,
+    "short_term_debt": 2000000.0,
+    "long_term_debt": 3000000.0,
+    "interest_expense": 500000.0
+  },
+  {
+    "company_id": "HK-CORP-55441",
+    "name": "Kowloon Textiles & Garments",
+    "revenue": 85000000.0,
+    "ebitda": 6100000.0,
+    "total_assets": 70000000.0,
+    "total_liabilities": 52000000.0,
+    "cash": 4000000.0,
+    "short_term_debt": 22000000.0,
+    "long_term_debt": 10000000.0,
+    "interest_expense": 4500000.0
+  }
+]
